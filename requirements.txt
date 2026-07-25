@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+redis
+openai
+anthropic
+groq
+prometheus-client
+pydantic
+pydantic-settings
+python-dotenv
+httpx
